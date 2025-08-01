@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    
+}
+
+h2 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+}
+
+input {
+    margin-bottom: 15px;
+    padding: 8px;
+}
+
+button {
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+button:hover {
+    background-color: #0056b3;
+}
+
+a {
+    text-align: center;
+    display: block;
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+.Body 
+{ 
+      height: 100vh;           margin: 0;           background-image: url('sign.webp');           background-size: cover;           filter: brightness(200%);           background-repeat:repeat;  background-color:rgba(255,255,255,0.8);
+    } 
+.Body1
+{ 
+    height: 100vh;           margin: 0;           background-image: url('login.png');           background-size: cover;           filter: brightness(200%);           background-repeat:repeat;  background-color:rgba(255,255,255,0.8);
+} 
+.Body2
+{ 
+    height: 100vh;           margin: 0;           background-image: url('home.jpg');           background-size: cover;           filter: brightness(200%);           background-repeat:repeat;  background-color:rgba(255,255,255,0.8);
+}
+.Body3
+{ 
+    height: 100vh;           margin: 0;           background-image: url('add_employee.jpg');           background-size: cover;           filter: brightness(200%);           background-repeat:repeat;  background-color:rgba(255,255,255,0.8);
+} 
